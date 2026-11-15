@@ -22,22 +22,22 @@
 
 ### 🔧 Currently Working On
 
+- [GerdsenAI/GerdsenAI-Agent-Skills](https://github.com/GerdsenAI/GerdsenAI-Agent-Skills) - Consolidated agent skills for coding, intelligence gathering, SDR/Meshtastic/edge comms, Jetson, cyber defense, mapping, AI training, and engineering schematics. Branding: GRUMMAN AI / GerdsenAI. No GitHub Actions.
 - [GerdsenAI/.github](https://github.com/GerdsenAI/.github) - 
 - [GerdsenAI/GerdsenAI_Document_Builder](https://github.com/GerdsenAI/GerdsenAI_Document_Builder) - Markdown to PDF document builder, includes branded cover page
 - [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai) - Website
 - [GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin) - Claude Code plugin for professional Markdown-to-PDF document creation powered by GerdsenAI Document Builder
-- [GerdsenAI/GerdsenAI-Depth-Anything-3-ROS2-Wrapper](https://github.com/GerdsenAI/GerdsenAI-Depth-Anything-3-ROS2-Wrapper) - ROS2 wrapper for Depth Anything 3 (https://github.com/ByteDance-Seed/Depth-Anything-3)
 
 ### 🚀 Latest Projects
 
 
 ### 🔀 Recent Pull Requests
 
+- [Security review: findings, CSP meta, and status notes (2026-11-09)](https://github.com/GerdsenAI/gerdsen-ai/pull/16) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [fix(mobile): harden card/header opaqueness; remove local Vercel link](https://github.com/GerdsenAI/gerdsen-ai/pull/15) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [Refine homepage hero, section overlays, and content framing](https://github.com/GerdsenAI/gerdsen-ai/pull/14) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [Feat/language additions](https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/pull/9) on [Seeed-Projects/Seeed-Jetson-DevelopTool](https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool)
 - [feat: mermaid pre-processing, 36-issue audit fixes (v0.8.1)](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin/pull/18) on [GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin)
-- [feat: image embedding, mermaid fixes, 36-issue audit (v3.0.0)](https://github.com/GerdsenAI/GerdsenAI_Document_Builder/pull/9) on [GerdsenAI/GerdsenAI_Document_Builder](https://github.com/GerdsenAI/GerdsenAI_Document_Builder)
 
 ### ⭐ Recent Stars
 
