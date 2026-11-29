@@ -22,10 +22,10 @@
 
 ### 🔧 Currently Working On
 
-- [GerdsenAI/GerdsenAI-Agent-Skills](https://github.com/GerdsenAI/GerdsenAI-Agent-Skills) - Consolidated agent skills for coding, intelligence gathering, SDR/Meshtastic/edge comms, Jetson, cyber defense, mapping, AI training, and engineering schematics. Branding: GRUMMAN AI / GerdsenAI. No GitHub Actions.
 - [GerdsenAI/.github](https://github.com/GerdsenAI/.github) - 
-- [GerdsenAI/GerdsenAI_Document_Builder](https://github.com/GerdsenAI/GerdsenAI_Document_Builder) - Markdown to PDF document builder, includes branded cover page
+- [GerdsenAI/GerdsenAI-Agent-Skills](https://github.com/GerdsenAI/GerdsenAI-Agent-Skills) - Consolidated agent skills for coding, intelligence gathering, SDR/Meshtastic/edge comms, Jetson, cyber defense, mapping, AI training, and engineering schematics. Branding: GRUMMAN AI / GerdsenAI. No GitHub Actions.
 - [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai) - Website
+- [GerdsenAI/GerdsenAI_Document_Builder](https://github.com/GerdsenAI/GerdsenAI_Document_Builder) - Markdown to PDF document builder, includes branded cover page
 - [GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin) - Claude Code plugin for professional Markdown-to-PDF document creation powered by GerdsenAI Document Builder
 
 ### 🚀 Latest Projects
