@@ -33,11 +33,11 @@
 
 ### 🔀 Recent Pull Requests
 
+- [Security review: fix SECURITY.md, document CSP/headers, note Dependabot alerts](https://github.com/GerdsenAI/gerdsen-ai/pull/17) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [Security review: findings, CSP meta, and status notes (2026-11-09)](https://github.com/GerdsenAI/gerdsen-ai/pull/16) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [fix(mobile): harden card/header opaqueness; remove local Vercel link](https://github.com/GerdsenAI/gerdsen-ai/pull/15) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [Refine homepage hero, section overlays, and content framing](https://github.com/GerdsenAI/gerdsen-ai/pull/14) on [GerdsenAI/gerdsen-ai](https://github.com/GerdsenAI/gerdsen-ai)
 - [Feat/language additions](https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool/pull/9) on [Seeed-Projects/Seeed-Jetson-DevelopTool](https://github.com/Seeed-Projects/Seeed-Jetson-DevelopTool)
-- [feat: mermaid pre-processing, 36-issue audit fixes (v0.8.1)](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin/pull/18) on [GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin](https://github.com/GerdsenAI/GerdsenAI-Markdown-To-PDF-Suite-Claude-Plugin)
 
 ### ⭐ Recent Stars
 
