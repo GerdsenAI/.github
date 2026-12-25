@@ -10,6 +10,9 @@ on:
   schedule:
     - cron: '0 0 * * 0'  # Run weekly on Sunday at midnight UTC
 
+permissions:
+  contents: read
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
@@ -18,21 +21,27 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          # git-auto-commit-action runs `git push origin` and does not configure
+          # its own credentials (v5.2.0 entrypoint.sh). Keep checkout credentials.
+          persist-credentials: true
 
       - name: Update cache-busting parameter
+        env:
+          PROFILE_README: profile/README.md
         run: |
           # Calculate week number for cache busting
           WEEK=$(date +%Y-W%V)
 
           # Update the profile README with new cache-busting parameter
-          sed -i "s/username=GerdsenAI-Admin&/username=GerdsenAI-Admin\&cache_bust=$WEEK\&/g" profile/README.md
+          sed -i "s/username=GerdsenAI-Admin&/username=GerdsenAI-Admin\&cache_bust=$WEEK\&/g" "$PROFILE_README"
 
           # Also update if cache_bust already exists
-          sed -i "s/cache_bust=[^&]*&/cache_bust=$WEEK\&/g" profile/README.md
+          sed -i "s/cache_bust=[^&]*&/cache_bust=$WEEK\&/g" "$PROFILE_README"
 
       - name: Commit changes
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@b863ae1933cb653a53c021fe36dbb774e1fb9403 # v5.2.0
         env:
           GITHUB_TOKEN: ${{ github.token }}
         with:
